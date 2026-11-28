@@ -26,10 +26,9 @@ B. Load Termux, and allow Termux access to the files on your phone with "termux-
 C. Copy the files from SomeFolder to the appropriate directory in Termux. We would use commands such as...
 
 echo $HOME
-mkdir -p ~/PhoneSight
-cp -a /storage/emulated/0/Applications/PhoneSight/. ~/PhoneSight/
-cd ~/PhoneSight
-bash phonesight.sh
+mkdir -p ~/YourApp
+cp -a /storage/emulated/0/Applications/YourApp/. ~/YourApp/
+cd ~/YourApp
 ```
 5. Running the app...
 ```
