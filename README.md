@@ -23,7 +23,7 @@ B. run the command, "apk install python" (for the latest version) or "apk instal
 ```
 A. Copy the python program to the phone.
 B. Load Termux, and allow Termux access to the files on your phone with "termux-setup-files" (if you havent already).
-C. go to the appropriate directory in Termux. to go to the phone storage you would use "cd ~/storage/shared", and then for example "cd Applications" (if you connect via usb to a computer, and created an Applications folder directly on the phone, and put your apps there, this is what I will be doing). 
+C. go to the appropriate directory in Termux. to go to the phone storage you would use "cd ~/storage/shared", and then for example "cd Applications" (if you connect via usb to a computer, and created a folder in an appropriate location, this is still being figured out "what is an appropriate location", because issues.). 
 D. (not sure if this is required) Make whatever file you intend to run, into an executable file , with the command "chmod +X 777 yourProgram.sh".
 E. My programs will run like "bash .\programName.sh", they will have a bash launcher, but if its a direct run of a python script then "python someFile.py" (this needs checking).
 ```
