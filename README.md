@@ -32,6 +32,5 @@ cd ~/YourApp
 ```
 5. Running the app...
 ```
-A. (not sure if this is required) Make whatever file you intend to run, into an executable file , with the command "chmod +X 777 yourProgram.sh"  (this needs checking).
-B. My programs will run like "bash .\programName.sh", they will have a bash launcher, but if its a direct run of a python script then "python someFile.py" (this needs checking).
+A. My programs will run like "bash .\programName.sh", they will have a bash launcher, but if its a direct run of a python script for some other app then possibly "python someFile.py". In my programs, I will be including a option to put a icon on the phone-desktop for easy launch.
 ```
