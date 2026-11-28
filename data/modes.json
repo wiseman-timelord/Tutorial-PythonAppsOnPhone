@@ -1,4 +1,0 @@
-{
-  "active": ["person", "highpower", "wifi", "bluetooth"],
-  "notes": "Which detection kinds are visible on the radar."
-}
