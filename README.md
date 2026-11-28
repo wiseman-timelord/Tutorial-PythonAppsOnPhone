@@ -19,7 +19,7 @@ B. Locate "Termux", just those letters nothing else, and install it.
 A. Run Termux.
 B. run the command, "apk install python" (for the latest version) or "apk install python 3.##" (install a specific version, specify the number).
 ```
-4. The app you intend to use must, fit the python version AND runs on linux without too many hardware requirements, if this is the case, then...
+4. The app you intend to use must, fit the python version AND runs on linux without too many non-phone hardware/software requirements, if this is the case, then...
 ```
 A. Copy the python program to the phone.
 B. Load Termux, and go to the appropriate directory.
