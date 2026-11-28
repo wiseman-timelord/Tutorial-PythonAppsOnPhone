@@ -17,7 +17,7 @@ B. Locate "Termux", just those letters nothing else, and install it.
 3. Install Python in Termux...
 ```
 A. Run Termux.
-B. run the command, "apk install python" (for the latest version) or "apk install python 3.##" (install a specific version, specify the number).
+B. run the command, "apk install python" (for the latest version) or "apk install python 3_##" (install a specific version, specify the number. It may be 3.## not 3_## (where ## is the subversion, ie 12).
 ```
 4. The app you intend to use must, fit the python version AND runs on linux without too many non-phone hardware/software requirements, if this is the case, then...
 ```
@@ -34,3 +34,7 @@ cd ~/YourApp
 ```
 A. My programs will run like "bash .\programName.sh", they will have a bash launcher, but if its a direct run of a python script for some other app then possibly "python someFile.py". In my programs, I will be including a option to put a icon on the phone-desktop for easy launch.
 ```
+
+### Notation
+- I would set a version of Python when you install it, because some things are not available in Python 3.14 currently (according to the AI). I will be seeing if I can get 1 app done with 3_14, and if not then downgrading to 3_12.
+- This is all new to me, though I will be updating this guide until I have a working App. This stuff all worked for me on my LineageOS phone.  
