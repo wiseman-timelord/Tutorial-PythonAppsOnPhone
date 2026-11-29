@@ -18,7 +18,7 @@ B. Locate "Termux", just those letters nothing else, and install it.
 ```
 A. Run Termux from the new shortcut.
 B-i. To install Python 3.12 (advised), run "pkg update", then "pkg install tur-repo", then "pkg install python3.12".
-B-ii. run the command, "apk install python" (for the latest version) or "apk install python 3_##" (install a specific version, specify the number. It may be 3.## not 3_## (where ## is the subversion, ie 12).
+B-ii. For the latest version of Python (not advised), run the command "apk install python".
 
 ```
 4. The app you intend to use must, fit the python version AND runs on linux without too many non-phone hardware/software requirements, if this is the case, then...
