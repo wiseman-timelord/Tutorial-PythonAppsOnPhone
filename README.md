@@ -36,5 +36,5 @@ A. My programs will run like "bash .\programName.sh", they will have a bash laun
 ```
 
 ### Notation
-- I would set a version of Python when you install it, because some things are not available in Python 3.14 currently (according to the AI). I will be seeing if I can get 1 app done with 3_14, and if not then downgrading to 3_12.
+- currently 28/11/2026 I would set a version of Python 3.12 when you install it, because some things are not available in Python 3.14, in-fact it stopped my programming project dead, and I had to revert to 3_12 after, so check these things.
 - This is all new to me, though I will be updating this guide until I have a working App. This stuff all worked for me on my LineageOS phone.  
